@@ -188,4 +188,6 @@
          @see https://www.w3.org/TR/SVG/paths.html#PathData
          -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">m-32,0l64,0l0,54l-64,0l0,-54z</string>
+    <!-- Controls whether the display spaces should be allowed to rotate to 180 degrees. -->
+    <bool name="config_allowAllRotations">true</bool>
 </resources>
