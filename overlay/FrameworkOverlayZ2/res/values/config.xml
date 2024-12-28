@@ -190,4 +190,9 @@
     <string name="config_mainBuiltInDisplayCutout" translatable="false">m-32,0l64,0l0,54l-64,0l0,-54z</string>
     <!-- Controls whether the display spaces should be allowed to rotate to 180 degrees. -->
     <bool name="config_allowAllRotations">true</bool>
+    <!-- Whether this device is supporting the software microphone toggle -->
+    <bool name="config_supportsMicToggle">true</bool>
+
+    <!-- Whether this device is supporting the camera toggle -->
+    <bool name="config_supportsCamToggle">true</bool>
 </resources>
