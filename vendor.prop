@@ -143,6 +143,9 @@ drm.service.enabled=true
 ro.vendor.mtk_widevine_drm_l1_support=1
 ro.netflix.bsp_rev=MTK6768-19055-1
 
+# FRP
+ro.frp.pst=/dev/block/by-name/frp
+
 # Picture Quality
 persist.vendor.sys.pq.mtk_disp_clarity_support=0
 persist.vendor.sys.pq.oddmr_dbi_support=0
