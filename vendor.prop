@@ -7,6 +7,7 @@ ro.config.vc_call_vol_default=4
 ro.config.vc_call_vol_steps=11
 ro.vendor.mtk_audio_tuning_tool_ver=V2.2
 vendor.audiohal.telephonytx.type=2
+vendor.audio.powerhal.latency.ul=true
 
 # Bluetooth
 persist.bluetooth.a2dp_offload.disabled=false
