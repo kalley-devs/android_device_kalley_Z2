@@ -6,6 +6,24 @@
 
 DEVICE_PATH := device/kalley/Z2
 
+# A/B
+AB_OTA_UPDATER := true
+AB_OTA_PARTITIONS := \
+    boot \
+    system \
+    dtbo \
+    init_boot \
+    system_ext \
+    system_dlkm \
+    product \
+    odm_dlkm \
+    vendor \
+    vendor_dlkm \
+    vendor_boot \
+    vbmeta \
+    vbmeta_vendor \
+    vbmeta_system
+
 # Architecture
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-2a-dotprod
