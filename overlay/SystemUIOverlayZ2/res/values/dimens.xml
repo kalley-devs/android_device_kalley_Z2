@@ -14,4 +14,6 @@
     <dimen name="status_bar_header_height_keyguard">@*android:dimen/status_bar_height_portrait</dimen>
 
     <dimen name="keyguard_indication_margin_bottom">32dp</dimen>
+    <!-- Blur radius behind Notification Shade -->
+    <dimen name="max_shade_window_blur_radius">17dp</dimen>
 </resources>

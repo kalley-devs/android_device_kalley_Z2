@@ -174,6 +174,7 @@ $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
     FrameworkOverlayZ2 \
+    Launcher3DeviceOverlay \
     SettingsOverlayZ2 \
     SystemUIOverlayZ2
 
