@@ -1,5 +1,11 @@
 # All blobs from sys_mssi_64_64only_ww-user 16 BP2A.250605.031.A3 1782911606 release-keys, unless pinned
 
+# AAL
+vendor/lib64/libaalservice.so
+vendor/lib64/libaal_cust.so
+vendor/lib64/libaal_key.so
+vendor/lib64/libaal_sec.so
+
 # Audio
 system_ext/bin/hw/android.hardware.audio.parameter_parser.service
 system_ext/etc/init/android.hardware.audio.parameter_parser.service.rc
