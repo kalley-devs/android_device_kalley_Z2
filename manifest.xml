@@ -1,5 +1,10 @@
 <manifest version="8.0" type="device" target-level="202404">
     <hal format="aidl">
+        <name>android.hardware.bluetooth.audio</name>
+        <version>4</version>
+        <fqname>IBluetoothAudioProviderFactory/default</fqname>
+    </hal>
+    <hal format="aidl">
         <name>android.hardware.soundtrigger3</name>
         <version>2</version>
         <fqname>ISoundTriggerHw/default</fqname>
