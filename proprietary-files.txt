@@ -513,3 +513,8 @@ vendor/firmware/E34_HKC6_88_JT_0x073C_0x1001_20250421.bin
 vendor/firmware/E34_HKC6_88_JT_0x073C_0x1002_20250526.bin
 vendor/firmware/E34_HKC6_88_JT_GC7272_0x073C_0x1003_20250609.bin
 vendor/firmware/remoteproc_scp
+
+# DRM (Widevine)
+vendor/apex/com.google.android.widevine.nonupdatable.apex
+vendor/lib64/mediadrm/libdrmclearkeyplugin.so
+vendor/lib64/mediadrm/libmockdrmcryptoplugin.so

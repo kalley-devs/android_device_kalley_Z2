@@ -135,6 +135,11 @@ ro.vendor.mtk_sdr_adaptive_support=0
 ro.vendor.mtk_ovl_bringup=0
 ro.vendor.mtk_prefer_64bit_proc=1
 
+# DRM
+drm.service.enabled=true
+ro.vendor.mtk_widevine_drm_l1_support=1
+ro.netflix.bsp_rev=MTK6768-19055-1
+
 # Picture Quality
 persist.vendor.sys.pq.mtk_disp_clarity_support=0
 persist.vendor.sys.pq.oddmr_dbi_support=0
