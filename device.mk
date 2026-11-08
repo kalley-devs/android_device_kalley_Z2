@@ -174,7 +174,8 @@ $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
     FrameworkOverlayZ2 \
-    SettingsOverlayZ2
+    SettingsOverlayZ2 \
+    SystemUIOverlayZ2
 
 PRODUCT_ENFORCE_RRO_TARGETS := *
 
