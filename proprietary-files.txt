@@ -666,3 +666,7 @@ vendor/lib64/libfile_op.so
 vendor/lib64/libnvram.so
 vendor/lib64/libnvram_sec.so
 vendor/lib64/vendor.mediatek.hardware.nvram-V1-ndk.so
+
+# VPU
+vendor/lib64/libmvpu_config_data.so
+vendor/lib64/libmvpu_wrapper.so
