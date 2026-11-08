@@ -209,3 +209,6 @@ ro.vendor.mtk.sensor.support=yes
 
 # Gatekeeper
 ro.hardware.gatekeeper=trustonic
+
+# USB
+vendor.usb.controller=musb-hdrc
