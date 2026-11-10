@@ -54,6 +54,15 @@ ro.vendor.mtk_zsdhdr_support=1
 vendor.camera.mdp.cz.enable=1
 vendor.camera.mdp.dre.enable=0
 
+# Connsys
+ro.vendor.connsys.dedicated.log.port=bt,wifi,gps,mcu
+ro.vendor.connsys.dedicated.log=1
+persist.vendor.connsys.chipid=-1
+persist.vendor.connsys.coredump.mode=0
+persist.vendor.connsys.dynamic.dump=0
+persist.vendor.connsys.patch.version=-1
+vendor.connsys.driver.ready=no
+
 # Crypto
 ro.crypto.volume.filenames_mode=aes-256-cts
 
