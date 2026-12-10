@@ -48,6 +48,10 @@
         <fqname>IPictureQuality_AIDL/default</fqname>
     </hal>
     <hal format="aidl">
+        <name>vendor.mediatek.hardware.mmagent</name>
+        <fqname>IMMAgent/default</fqname>
+    </hal>
+    <hal format="aidl">
         <name>vendor.trustonic.tee</name>
         <fqname>ITee/default</fqname>
     </hal>
