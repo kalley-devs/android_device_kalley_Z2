@@ -20,6 +20,7 @@ from extract_utils.main import (
 namespace_imports = [
     'device/kalley/Z2',
     'hardware/mediatek',
+    'hardware/mediatek/libmtkperf_client',
 ]
 
 

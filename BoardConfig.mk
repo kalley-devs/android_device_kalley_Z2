@@ -135,6 +135,7 @@ VENDOR_SECURITY_PATCH := 2026-06-05
 BOOT_SECURITY_PATCH := $(VENDOR_SECURITY_PATCH)
 
 # SELinux
+include device/lineage/sepolicy/libperfmgr/sepolicy.mk
 include device/mediatek/sepolicy_vndr/SEPolicy.mk
 
 # VINTF
