@@ -37,6 +37,12 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    (
+        'vendor/etc/init/init.volte_imcb.rc',
+        'vendor/etc/init/init.volte_ua.rc',
+    ): blob_fixup()
+        .regex_replace(r'[ \t]+(?=\n)', '')
+        .regex_replace(r'\n+\Z', '\n'),
     'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
         .apktool_patch('blob-patches/ImsService.patch'),
     'system_ext/lib64/libimsma.so': blob_fixup()
@@ -92,6 +98,8 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/mnld': blob_fixup()
         .replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so')
         .replace_needed('libmnl.so', 'libmnl-mtk.so'),
+    'vendor/lib64/libutinterface_custom_md.so': blob_fixup()
+        .add_needed('libutinterface_md.so'),
     (
         'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so',
         'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so',
