@@ -203,3 +203,6 @@ ro.surface_flinger.primary_display_orientation=ORIENTATION_0
 ro.surface_flinger.set_idle_timer_ms=3000
 ro.surface_flinger.set_touch_timer_ms=500
 vendor.sf.hwc_repaint_fmt=3
+
+# Gatekeeper
+ro.hardware.gatekeeper=trustonic
