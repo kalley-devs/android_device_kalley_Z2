@@ -50,6 +50,7 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/egl/libGLES_mali.so',
         'vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so',
         'vendor/lib64/hw/mapper.mediatek.so',
+        'vendor/lib64/libcodec2_fsr.so',
         'vendor/lib64/libgpud.so',
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V2-ndk.so',
         'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V4-ndk.so',
@@ -64,6 +65,11 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/libsilkybrightnesscore.so',
     ): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+    (
+        'vendor/lib64/libcodec2_mtk_vdec.so',
+        'vendor/lib64/libcodec2_mtk_venc.so',
+    ): blob_fixup()
+        .replace_needed('libformatter.so', 'libformatter-mtk.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
