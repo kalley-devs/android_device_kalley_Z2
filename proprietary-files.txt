@@ -426,6 +426,18 @@ vendor/etc/user_front.cfg
 vendor/etc/user_main.cfg
 vendor/etc/user_wide.cfg
 
+# Connectivity
+vendor/bin/stp_dump3
+vendor/bin/wmt_launcher
+vendor/bin/wmt_loader
+vendor/etc/init/init.connfem.rc
+vendor/etc/init/init.wmt_drv.rc
+vendor/firmware/connfem.cfg
+vendor/firmware/soc1_0_patch_mcu_1a_1_hdr.bin
+vendor/firmware/soc1_0_ram_mcu_1a_1_hdr.bin
+vendor/firmware/soc1_0_ram_wifi_1a_1_hdr.bin
+vendor/lib64/libconnfem.so
+
 # Display
 vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek
 vendor/bin/hw/android.hardware.graphics.composer@3.3-service
