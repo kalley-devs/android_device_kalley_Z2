@@ -210,6 +210,9 @@ ro.vendor.mtk.sensor.support=yes
 # Gatekeeper
 ro.hardware.gatekeeper=trustonic
 
+# Keymint
+ro.hardware.kmsetkey=trustonic
+
 # Media
 debug.stagefright.c2inputsurface=-1
 media.c2.dmabuf.padding=3072

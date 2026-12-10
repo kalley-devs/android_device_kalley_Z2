@@ -158,6 +158,10 @@ PRODUCT_PACKAGES += \
     init.sensor_1_0.rc \
     ueventd.mt6768.rc
 
+# Keymint
+PRODUCT_COPY_FILES += \
+    frameworks/native/data/etc/android.hardware.keystore.app_attest_key.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.keystore.app_attest_key.xml
+
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
