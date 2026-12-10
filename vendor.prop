@@ -218,5 +218,9 @@ ro.vendor.jpeg_decode_sw_opt=1
 vendor.mtk.vdec.decode.error.handle.mode=3
 vendor.mtk.vdec.waitkeyframeforplay=11
 
+# TEE
+ro.vendor.mtk_tee_gp_support=1
+ro.vendor.mtk_trustonic_tee_support=1
+
 # USB
 vendor.usb.controller=musb-hdrc
