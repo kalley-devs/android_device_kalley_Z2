@@ -530,6 +530,17 @@ vendor/apex/com.google.android.widevine.nonupdatable.apex
 vendor/lib64/mediadrm/libdrmclearkeyplugin.so
 vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
 
+# Fingerprint
+vendor/bin/hw/vendor.hardware.biometrics.side.aidl.fingerprint-service
+vendor/etc/init/fingerprint-goodix.rc
+vendor/etc/vintf/manifest/fingerprint-goodix.xml
+vendor/lib64/hw/fingerprint.default.so
+vendor/lib64/hw/gf_fingerprint.default.so
+vendor/lib64/libgf_ca.so
+vendor/lib64/libgf_hal.so
+vendor/lib64/libgoodixfingerprint.so
+vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint.cap.so
+
 # Fuelgauge
 vendor/bin/fuelgauged
 vendor/bin/fuelgauged_nvram
