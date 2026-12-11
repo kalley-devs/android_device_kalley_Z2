@@ -534,8 +534,8 @@ vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
 vendor/bin/hw/vendor.hardware.biometrics.side.aidl.fingerprint-service
 vendor/etc/init/fingerprint-goodix.rc
 vendor/etc/vintf/manifest/fingerprint-goodix.xml
-vendor/lib64/hw/fingerprint.default.so
-vendor/lib64/hw/gf_fingerprint.default.so
+vendor/lib64/hw/fingerprint.default.so;FIX_SONAME
+vendor/lib64/hw/gf_fingerprint.default.so;FIX_SONAME
 vendor/lib64/libgf_ca.so
 vendor/lib64/libgf_hal.so
 vendor/lib64/libgoodixfingerprint.so
