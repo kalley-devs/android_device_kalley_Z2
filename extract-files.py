@@ -37,6 +37,9 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    'vendor/etc/libnfc-hal-st.conf': blob_fixup()
+        .regex_replace('White list', 'Allow list')
+        .regex_replace('DEVICE_HOST_WHITE_LIST', 'DEVICE_HOST_ALLOW_LIST'),
     (
         'vendor/etc/init/init.volte_imcb.rc',
         'vendor/etc/init/init.volte_ua.rc',

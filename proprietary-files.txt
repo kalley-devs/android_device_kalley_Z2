@@ -686,6 +686,12 @@ vendor/etc/init/vendor.mediatek.hardware.mmagent-service.rc
 vendor/lib64/mt6768/libmmagent.so;SYMLINK=vendor/lib64/libmmagent.so
 vendor/lib64/vendor.mediatek.hardware.mmagent-V1-ndk.so
 
+# NFC
+vendor/etc/libnfc-hal-st.conf
+vendor/etc/libnfc-nci.conf
+vendor/etc/st54l_conf.txt
+vendor/firmware/st54l_fw.bin
+
 # NVRAM
 vendor/bin/hw/vendor.mediatek.hardware.nvram-service
 vendor/bin/nvram_daemon
